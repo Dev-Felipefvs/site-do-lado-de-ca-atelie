@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Lado de Cá · Roupas pintadas e bordadas à mão em Maceió</title>
+<meta name="description" content="Vitrine do ateliê Do Lado de Cá, de Ana Cláudia Vieira, em Maceió: vestidos, conjuntos e blusas pintados e bordados à mão, peças únicas. Bordados e papel machê sob encomenda. Peça pelo WhatsApp.">
+<meta property="og:title" content="Do Lado de Cá · Ateliê de ideias">
+<meta property="og:description" content="Roupas pintadas e bordadas à mão. Uma de cada. Peça pelo WhatsApp.">
+<meta property="og:image" content="img/conjunto-folhas-1.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E2620'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' text-anchor='middle' fill='%23F4EFE6'%3Ec%C3%A1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/conjunto-folhas-1.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#loja">Pular para a loja</a>
+
+<div class="announce" role="note">
+  <p><span>Peças únicas, pintadas e bordadas à mão</span><span class="dot" aria-hidden="true">·</span><span>Atendimento pelo WhatsApp</span></p>
+</div>
+
+<header class="header" id="topo">
+  <div class="header__in">
+    <div class="header__left">
+      <button class="icon-btn" id="btnMenu" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12"/></svg><span class="icon-btn__label">Menu</span>
+      </button>
+      <button class="icon-btn" id="btnBusca" aria-label="Buscar peças" aria-controls="busca" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span class="icon-btn__label">Buscar</span>
+      </button>
+    </div>
+    <a class="logo" href="#topo" aria-label="Do Lado de Cá, início">
+      <span class="logo__main">Do Lado de Cá</span>
+      <span class="logo__sub">ateliê de ideias</span>
+    </a>
+    <div class="header__right">
+      <button class="icon-btn" id="btnFav" aria-label="Ver favoritos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20Z"/></svg>
+        <span class="badge" id="favCount" hidden>0</span>
+      </button>
+      <button class="icon-btn" id="btnSacola" aria-label="Abrir sacola" aria-controls="sacola" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="badge" id="bagCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+  <div class="busca" id="busca" hidden>
+    <label class="sr" for="buscaInput">Buscar peças</label>
+    <input id="buscaInput" type="search" placeholder="Buscar: vestido, bordado, branco..." autocomplete="off">
+  </div>
+</header>
+
+<main>
+
+<!-- HERO: fotos lado a lado, animadas pelo scroll -->
+<section class="hero" id="hero" aria-label="Apresentação">
+  <div class="hero__sticky">
+    <div class="hero__grid">
+      <figure class="hero__ph"><img src="img/conjunto-folhas-1.jpg" alt="Conjunto branco com folhas azuis pintadas e bordadas à mão" fetchpriority="high" width="1200" height="1500"></figure>
+      <figure class="hero__ph"><img src="img/vestido-passarinho-2.jpg" alt="Vestido longo pink com passarinho bordado" width="1200" height="1500"></figure>
+      <figure class="hero__ph"><img src="img/conjunto-reveillon-2.jpg" alt="Conjunto branco de réveillon com bordado delicado" width="1200" height="1500"></figure>
+      <figure class="hero__ph"><img src="img/vestido-geometrico-1.jpg" alt="Vestido longo areia com formas geométricas pintadas à mão" width="1200" height="1500"></figure>
+    </div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light">Mini coleção de verão · Maceió</p>
+      <h1 class="hero__title">Do Lado de Cá</h1>
+      <p class="hero__lead">Roupas pintadas e bordadas à mão. <em class="nw">Uma de cada.</em></p>
+      <a class="btn btn--light" href="#lancamentos">Ver coleção</a>
+    </div>
+    <ol class="hero__beats" aria-hidden="true">
+      <li class="beat" data-from="0.22" data-to="0.55">Cada ponto é feito à mão.</li>
+      <li class="beat" data-from="0.55" data-to="0.9">Peça única não se repete.</li>
+    </ol>
+    <div class="hero__hint" aria-hidden="true"><span></span>Role</div>
+  </div>
+</section>
+
+<!-- FAIXA DE BENEFÍCIOS -->
+<section class="perks" aria-label="Por que comprar aqui">
+  <ul class="perks__list">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M14 4h6v6"/><circle cx="7" cy="17" r="1.6"/></svg>Pintado e bordado à mão</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 14.4 9l5.9.5-4.5 3.9 1.4 5.8L12 16.1l-5.2 3.1 1.4-5.8-4.5-3.9 5.9-.5Z"/></svg>Peças únicas e exclusivas</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4c3 3 3 13 0 16M18 4c-3 3-3 13 0 16M6 12h12"/></svg>Linho, viscose, algodão e malha</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 6 15a8 8 0 1 1 3 3Z"/></svg>Pedido direto no WhatsApp</li>
+  </ul>
+</section>
+
+<!-- CATEGORIAS -->
+<section class="cats sec" aria-labelledby="catsTitle">
+  <div class="sec__head sec__head--center">
+    <p class="eyebrow">Navegue por</p>
+    <h2 id="catsTitle" class="h2">Categorias</h2>
+  </div>
+  <ul class="cats__list">
+    <li><a class="cat" href="#loja" data-cat="vestidos"><span class="cat__img"><img src="img/vestido-passarinho-1-sm.jpg" alt="" loading="lazy" width="600" height="750"></span><span class="cat__name">Vestidos</span></a></li>
+    <li><a class="cat" href="#loja" data-cat="conjuntos"><span class="cat__img"><img src="img/conjunto-folhas-2-sm.jpg" alt="" loading="lazy" width="600" height="750"></span><span class="cat__name">Conjuntos</span></a></li>
+    <li><a class="cat" href="#loja" data-cat="blusas"><span class="cat__img"><img src="img/regata-preta-1-sm.jpg" alt="" loading="lazy" width="600" height="750"></span><span class="cat__name">Blusas</span></a></li>
+    <li><a class="cat" href="#loja" data-cat="bordados"><span class="cat__img"><img src="img/bastidor-flores-1-sm.jpg" alt="" loading="lazy" width="500" height="667"></span><span class="cat__name">Bordados</span></a></li>
+    <li><a class="cat" href="#loja" data-cat="papelmache"><span class="cat__img"><img src="img/cores-do-brasil-2-sm.jpg" alt="" loading="lazy" width="500" height="616"></span><span class="cat__name">Papel machê</span></a></li>
+  </ul>
+</section>
+
+<!-- BANNER DE CAMPANHA -->
+<section class="campaign" aria-labelledby="campTitle">
+  <div class="campaign__media">
+    <img src="img/conjunto-reveillon-1.jpg" alt="Conjunto branco de blusa cropped e saia longa, com fogos de réveillon ao fundo" loading="lazy" width="1200" height="1500">
+  </div>
+  <div class="campaign__text">
+    <p class="eyebrow eyebrow--light">Réveillon · peça única</p>
+    <h2 id="campTitle" class="h2 h2--light">Um toque<br><em>muda tudo.</em></h2>
+    <p>Branco, bordado delicado e acessórios prateados. O conjunto da mini coleção de verão, feito para celebrar a chegada do ano.</p>
+    <button class="btn btn--light" type="button" data-open="DLC-03">Ver conjunto</button>
+    <svg class="stitch" viewBox="0 0 320 40" aria-hidden="true"><path d="M2 30 C60 2, 110 38, 160 18 S260 4, 318 26"/></svg>
+  </div>
+</section>
+
+<!-- LANÇAMENTOS (carrossel) -->
+<section class="launch sec" id="lancamentos" aria-labelledby="launchTitle">
+  <div class="sec__head sec__head--row">
+    <div>
+      <p class="eyebrow">Mini coleção de verão</p>
+      <h2 id="launchTitle" class="h2">Lançamentos</h2>
+    </div>
+    <div class="arrows">
+      <button class="arrow" id="prevL" aria-label="Peças anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="arrow" id="nextL" aria-label="Próximas peças"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+  <div class="track" id="trackL" tabindex="0" aria-label="Carrossel de lançamentos"></div>
+</section>
+
+<!-- BANNER DUPLO: customização -->
+<section class="duo" aria-labelledby="duoTitle">
+  <figure class="duo__ph"><img src="img/customizacao-1.jpg" alt="Vestido branco customizado com pintura geométrica" loading="lazy" width="864" height="1136"></figure>
+  <figure class="duo__ph"><img src="img/customizacao-2.jpg" alt="Detalhe da pintura e do bordado feitos à mão" loading="lazy" width="1100" height="1467"></figure>
+  <div class="duo__copy">
+    <p class="eyebrow eyebrow--light">Customize sua peça</p>
+    <h2 id="duoTitle" class="h2 h2--light">Aquela peça que você ama <em>ganha nova vida.</em></h2>
+    <p>Vestido, calça ou blusa: a Ana pinta e borda para você não perder a sua peça especial.</p>
+    <a class="btn btn--light" data-wa="custom" href="https://wa.me/5582993510953" target="_blank" rel="noopener">Quero customizar</a>
+  </div>
+</section>
+
+<!-- DO ATELIÊ (4 colunas) -->
+<section class="trends sec" aria-labelledby="trendsTitle">
+  <div class="sec__head sec__head--center">
+    <p class="eyebrow">Sob encomenda</p>
+    <h2 id="trendsTitle" class="h2">Do ateliê</h2>
+  </div>
+  <ul class="trends__list">
+    <li><button class="trend" type="button" data-open="DLC-B06"><img src="img/quadro-cair-em-mim-1-sm.jpg" alt="" loading="lazy" width="500" height="667"><span class="trend__txt"><strong>Poesia bordada</strong><small>Frases em linha preta</small></span></button></li>
+    <li><button class="trend" type="button" data-open="DLC-B08"><img src="img/bastidor-flores-2-sm.jpg" alt="" loading="lazy" width="500" height="667"><span class="trend__txt"><strong>Flores</strong><small>Ponto atrás de ponto</small></span></button></li>
+    <li><button class="trend" type="button" data-open="DLC-B01"><img src="img/bastidor-passarinho-1-sm.jpg" alt="" loading="lazy" width="500" height="667"><span class="trend__txt"><strong>Passarinhos</strong><small>Bastidores coloridos</small></span></button></li>
+    <li><button class="trend" type="button" data-open="DLC-P01"><img src="img/cores-do-brasil-1-sm.jpg" alt="" loading="lazy" width="500" height="616"><span class="trend__txt"><strong>Cores do Brasil</strong><small>Potes em papel machê</small></span></button></li>
+  </ul>
+</section>
+
+<!-- LOJA COMPLETA -->
+<section class="shop sec" id="loja" aria-labelledby="shopTitle">
+  <div class="sec__head sec__head--row">
+    <div>
+      <p class="eyebrow">Vitrine</p>
+      <h2 id="shopTitle" class="h2">Todas as peças</h2>
+    </div>
+    <p class="shop__count" id="shopCount" aria-live="polite"></p>
+  </div>
+  <div class="filters" role="toolbar" aria-label="Filtrar por categoria" id="filters"></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>Nenhuma peça encontrada. <button type="button" class="link" id="clearFilters">Ver todas</button></p>
+</section>
+
+<!-- QUEM FAZ -->
+<section class="about sec" id="sobre" aria-labelledby="aboutTitle">
+  <figure class="about__ph"><img src="img/atelie-flor-e-ser.jpg" alt="Quadro bordado Flor e Ser no ateliê, com flores secas" loading="lazy" width="1100" height="1467"></figure>
+  <div class="about__txt">
+    <p class="eyebrow">Quem faz</p>
+    <h2 id="aboutTitle" class="h2">Feito com a mão<br><em>e com o coração.</em></h2>
+    <p>O Do Lado de Cá é o ateliê de ideias de Ana Cláudia Vieira, em Maceió. Arquiteta de formação, ela pinta e borda cada peça à mão, uma de cada vez.</p>
+    <p>Roupas da coleção, bordados com poesia e papel machê colorido. E a sua própria peça, se você quiser dar um novo toque nela.</p>
+    <ol class="steps" aria-label="Como pedir">
+      <li><span>01</span>Escolha a peça na vitrine.</li>
+      <li><span>02</span>Chame no WhatsApp ou envie a sacola.</li>
+      <li><span>03</span>Combine tamanho, valor e entrega com a Ana.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq sec" id="faq" aria-labelledby="faqTitle">
+  <div class="sec__head">
+    <p class="eyebrow">Dúvidas</p>
+    <h2 id="faqTitle" class="h2">Perguntas frequentes</h2>
+  </div>
+  <div class="faq__list">
+    <details><summary>Dá para pagar pelo site?</summary><p>Não. O site é uma vitrine. Você escolhe as peças e o pedido segue pelo WhatsApp, onde a Ana confirma se a peça está disponível, o valor e a forma de pagamento.</p></details>
+    <details><summary>As peças são únicas?</summary><p>Sim. As roupas da coleção são pintadas e bordadas à mão, então cada uma é única e exclusiva. Se gostou, chame logo para reservar a sua.</p></details>
+    <details><summary>Quais são os tecidos?</summary><p>Linho, viscose, algodão e malha, conforme a peça. A descrição de cada uma diz o tecido.</p></details>
+    <details><summary>Tem tamanhos?</summary><p><!-- EDITAR: tamanhos disponíveis -->Pergunte pelo WhatsApp os tamanhos e as medidas da peça que você escolheu.</p></details>
+    <details><summary>Vocês entregam?</summary><p><!-- EDITAR: entrega, retirada e frete -->A entrega ou a retirada é combinada pelo WhatsApp, junto com o pedido.</p></details>
+    <details><summary>Posso customizar uma roupa minha?</summary><p>Pode. Vestido, calça ou blusa que você ama ganham pintura e bordado à mão. Mande uma foto da peça no WhatsApp para conversar.</p></details>
+    <details><summary>Como encomendo um bordado ou papel machê?</summary><p>Os bordados, quadros e potes de papel machê são feitos sob encomenda. A agenda está aberta: chame no WhatsApp com a peça que você viu aqui.</p></details>
+    <details><summary>As fotos mostram a peça real?</summary><p>Algumas fotos da coleção são montagens de divulgação feitas pela marca a partir das peças. Se quiser ver a peça em foto real, é só pedir pelo WhatsApp.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final" aria-labelledby="finalTitle">
+  <svg class="final__stitch" viewBox="0 0 600 60" aria-hidden="true"><path d="M4 40 C120 4, 220 56, 300 28 S480 6, 596 34"/></svg>
+  <h2 id="finalTitle" class="h2">Viu uma peça <em>que é a sua cara?</em></h2>
+  <p>Chame a Ana no WhatsApp. Ela responde e reserva para você.</p>
+  <a class="btn btn--dark" data-wa="geral" href="https://wa.me/5582993510953" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__in">
+    <div class="footer__brand">
+      <p class="logo logo--foot"><span class="logo__main">Do Lado de Cá</span><span class="logo__sub">ateliê de ideias</span></p>
+      <p>Roupas, bordados e papel machê feitos à mão por Ana Cláudia Vieira. Maceió, Alagoas. Atendimento online e pelo WhatsApp.</p>
+    </div>
+    <nav class="footer__col" aria-label="Categorias">
+      <p class="footer__h">Loja</p>
+      <a href="#loja" data-cat="vestidos">Vestidos</a>
+      <a href="#loja" data-cat="conjuntos">Conjuntos</a>
+      <a href="#loja" data-cat="blusas">Blusas</a>
+      <a href="#loja" data-cat="bordados">Bordados</a>
+      <a href="#loja" data-cat="papelmache">Papel machê</a>
+    </nav>
+    <nav class="footer__col" aria-label="Ateliê">
+      <p class="footer__h">Ateliê</p>
+      <a href="#lancamentos">Lançamentos</a>
+      <a href="#sobre">Quem faz</a>
+      <a data-wa="custom" href="https://wa.me/5582993510953" target="_blank" rel="noopener">Customizar peça</a>
+      <a href="#faq">Perguntas frequentes</a>
+    </nav>
+    <div class="footer__col">
+      <p class="footer__h">Atendimento</p>
+      <a data-wa="geral" href="https://wa.me/5582993510953" target="_blank" rel="noopener">WhatsApp (82) 99351-0953</a>
+      <a href="https://www.instagram.com/doladodeca_/" target="_blank" rel="noopener">Instagram @doladodeca_</a>
+      <a href="https://dev-felipefvs.github.io/site-do-lado-de-ca/" target="_blank" rel="noopener">Consultoria de arquitetura</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© <span id="ano">2026</span> Do Lado de Cá · Ana Cláudia Vieira. Vitrine sem pagamento online: pedidos pelo WhatsApp.</p>
+    <p class="mareme-credit">Site por <a href="https://mareme.com.br" target="_blank" rel="noopener">MAREME Digital</a></p>
+  </div>
+</footer>
+
+<!-- MENU -->
+<div class="scrim" id="scrim" hidden></div>
+<nav class="drawer drawer--left" id="menu" aria-label="Menu" hidden>
+  <div class="drawer__head">
+    <p class="drawer__title">Menu</p>
+    <button class="icon-btn" data-close aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <ul class="menu__list">
+    <li><a href="#lancamentos">Lançamentos</a></li>
+    <li><a href="#loja" data-cat="vestidos">Vestidos</a></li>
+    <li><a href="#loja" data-cat="conjuntos">Conjuntos</a></li>
+    <li><a href="#loja" data-cat="blusas">Blusas</a></li>
+    <li><a href="#loja" data-cat="bordados">Bordados</a></li>
+    <li><a href="#loja" data-cat="papelmache">Papel machê</a></li>
+    <li><a href="#sobre">Quem faz</a></li>
+    <li><a href="#faq">Perguntas frequentes</a></li>
+  </ul>
+  <a class="btn btn--dark btn--block" data-wa="geral" href="https://wa.me/5582993510953" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</nav>
+
+<!-- SACOLA -->
+<aside class="drawer drawer--right" id="sacola" aria-label="Sacola" hidden>
+  <div class="drawer__head">
+    <p class="drawer__title">Sua sacola</p>
+    <button class="icon-btn" data-close aria-label="Fechar sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <ul class="bag__list" id="bagList"></ul>
+  <p class="bag__empty" id="bagEmpty">Sua sacola está vazia. Escolha as peças e envie a lista pelo WhatsApp.</p>
+  <div class="bag__foot" id="bagFoot" hidden>
+    <label for="bagNote" class="bag__label">Observação (tamanho, cor, dúvida)</label>
+    <textarea id="bagNote" rows="2" placeholder="Opcional"></textarea>
+    <p class="bag__info">Sem pagamento no site. A Ana confirma disponibilidade e valores pelo WhatsApp.</p>
+    <button class="btn btn--dark btn--block" id="sendBag" type="button">Enviar pedido</button>
+  </div>
+</aside>
+
+<!-- MODAL DO PRODUTO -->
+<dialog class="pmodal" id="pmodal" aria-labelledby="pmName">
+  <div class="pmodal__in">
+    <button class="icon-btn pmodal__close" id="pmClose" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="pmodal__gal">
+      <img id="pmImg" src="" alt="">
+      <div class="pmodal__thumbs" id="pmThumbs"></div>
+    </div>
+    <div class="pmodal__info">
+      <p class="pmodal__meta"><span id="pmSelo"></span> · <span id="pmRef"></span></p>
+      <h3 id="pmName" class="pmodal__name"></h3>
+      <p class="pmodal__price" id="pmPrice"></p>
+      <p class="pmodal__desc" id="pmDesc"></p>
+      <div class="pmodal__actions">
+        <a class="btn btn--dark" id="pmWa" href="#" target="_blank" rel="noopener">Quero esta</a>
+        <button class="btn btn--line" id="pmBag" type="button">Pôr na sacola</button>
+        <button class="icon-btn icon-btn--fav" id="pmFav" type="button" aria-pressed="false" aria-label="Favoritar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20Z"/></svg></button>
+      </div>
+      <p class="pmodal__note">Sem pagamento no site. A conversa segue no WhatsApp.</p>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="produtos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
